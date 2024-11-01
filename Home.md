@@ -1,3 +1,4 @@
-# Wiki de Projet Instrumentation Virtuelle - Groupe LASER/VIDEO FISE 2024-2025
+# Wiki de Projet Instrumentation Virtuelle
+ Groupe LASER/VIDEO FISE 2024-2025
 
 
